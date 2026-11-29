@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "misAJour": "2026-11-29",
+  "misAJour": "2026-11-29T19:28",
   "equipes": [
     {
       "id": "alpes-nord",
@@ -9,16 +9,16 @@
         {
           "id": "38001",
           "nom": "38. GRENOBLE",
-          "enseigne": "TDF BOKS GRENOBLE",
-          "rue": "???",
+          "enseigne": "À compléter",
+          "rue": "À compléter",
           "cp": "38000",
           "ville": "Grenoble"
         },
         {
           "id": "74371",
           "nom": "74. PRINGY",
-          "enseigne": "TDF BOKS PRINGY",
-          "rue": "???",
+          "enseigne": "À compléter",
+          "rue": "À compléter",
           "cp": "74370",
           "ville": "Pringy"
         }
@@ -81,6 +81,14 @@
           "rue": "218 All. des Architectes",
           "cp": "06700",
           "ville": "St-Laurent-du-Var"
+        },
+        {
+          "id": "83619",
+          "nom": "83. LA MOTTE",
+          "enseigne": "Midi Logistic",
+          "rue": "2252 Rte de Bagnols",
+          "cp": "83920",
+          "ville": "La Motte"
         }
       ]
     },
@@ -96,8 +104,8 @@
         {
           "id": "26789",
           "nom": "26. MALATAVERNE",
-          "enseigne": "?? Europe Epidou ??",
-          "rue": "???",
+          "enseigne": "À compléter",
+          "rue": "À compléter",
           "cp": "26780",
           "ville": "St-Laurent du Var"
         },
