@@ -81,14 +81,6 @@
           "rue": "218 All. des Architectes",
           "cp": "06700",
           "ville": "St-Laurent-du-Var"
-        },
-        {
-          "id": "26789",
-          "nom": "26. MALATAVERNE",
-          "enseigne": "?? Europe Epidou ??",
-          "rue": "???",
-          "cp": "26780",
-          "ville": "St-Laurent du Var"
         }
       ]
     },
@@ -101,6 +93,14 @@
       "id": "rhone-ardeche",
       "nom": "Rhône-Ardèche",
       "sites": [
+        {
+          "id": "26789",
+          "nom": "26. MALATAVERNE",
+          "enseigne": "?? Europe Epidou ??",
+          "rue": "???",
+          "cp": "26780",
+          "ville": "St-Laurent du Var"
+        },
         {
           "id": "69209",
           "nom": "69. VENISSIEUX",
