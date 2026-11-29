@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "misAJour": "2026-11-29",
+  "equipes": [
+    {
+      "id": "alpes-nord",
+      "nom": "Alpes-Nord",
+      "sites": [
+        {
+          "id": "38001",
+          "nom": "38. GRENOBLE",
+          "enseigne": "TDF BOKS GRENOBLE",
+          "rue": "???",
+          "cp": "38000",
+          "ville": "Grenoble"
+        },
+        {
+          "id": "74371",
+          "nom": "74. PRINGY",
+          "enseigne": "TDF BOKS PRINGY",
+          "rue": "???",
+          "cp": "74370",
+          "ville": "Pringy"
+        }
+      ]
+    },
+    {
+      "id": "auvergne-loire",
+      "nom": "Auvergne-Loire",
+      "sites": [
+        {
+          "id": "15009",
+          "nom": "15. AURILLAC",
+          "enseigne": "Cantal Express",
+          "rue": "6 rue Gabriel Lacoste",
+          "cp": "15130",
+          "ville": "Arpajon sur Cère"
+        },
+        {
+          "id": "42359",
+          "nom": "42. LA TALAUDIÈRE",
+          "enseigne": "2LCM",
+          "rue": "3352 rue Jean Rostand",
+          "cp": "42350",
+          "ville": "La Talaudière"
+        },
+        {
+          "id": "1154057",
+          "nom": "43. BRIOUDE",
+          "enseigne": "Carrefour",
+          "rue": "40 Rte de Clermont Ferrand",
+          "cp": "43100",
+          "ville": "BRIOUDE"
+        },
+        {
+          "id": "43709",
+          "nom": "43. ST PIERRE EYNAC",
+          "enseigne": "LCS 43",
+          "rue": "Zone Artisanale Lachamp",
+          "cp": "43260",
+          "ville": "Saint-Pierre-Eynac"
+        },
+        {
+          "id": "63379",
+          "nom": "63. COURNON D'AUVERGNE",
+          "enseigne": "Europ'Express",
+          "rue": "2 Rue Eugène Rénaux",
+          "cp": "63800",
+          "ville": "Cournon-d'Auvergne"
+        }
+      ]
+    },
+    {
+      "id": "cote_d_azur",
+      "nom": "Côte d'Azur",
+      "sites": [
+        {
+          "id": "6709",
+          "nom": "06. ANTIBES",
+          "enseigne": "SPANO",
+          "rue": "218 All. des Architectes",
+          "cp": "06700",
+          "ville": "St-Laurent-du-Var"
+        },
+        {
+          "id": "26789",
+          "nom": "26. MALATAVERNE",
+          "enseigne": "?? Europe Epidou ??",
+          "rue": "???",
+          "cp": "26780",
+          "ville": "St-Laurent du Var"
+        }
+      ]
+    },
+    {
+      "id": "provence-alpes",
+      "nom": "Provence-Alpes",
+      "sites": []
+    },
+    {
+      "id": "rhone-ardeche",
+      "nom": "Rhône-Ardèche",
+      "sites": []
+    }
+  ]
+}
